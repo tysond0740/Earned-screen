@@ -1,0 +1,26 @@
+{
+  "name": "InputBindings",
+  "maps": [
+    {
+      "name": "Gameplay",
+      "id": "1f5f5fb8-8086-4bb8-8aa2-a4f7c7f40d80",
+      "actions": [
+        {"name": "Move", "type": "Value", "id": "eb8f3077-9ca7-4c0d-a2b8-85702d95fef0", "expectedControlType": "Vector2"},
+        {"name": "Sprint", "type": "Button", "id": "0fe8c699-2298-4a36-8cb7-3384f3830f9c", "expectedControlType": "Button"},
+        {"name": "Jump", "type": "Button", "id": "d0ea20ea-f95b-4397-bf85-99de8259b7ac", "expectedControlType": "Button"},
+        {"name": "Fire", "type": "Button", "id": "9deefb09-cdb8-43de-a1e4-63facf6ce770", "expectedControlType": "Button"}
+      ],
+      "bindings": [
+        {"name": "WASD", "id": "0001", "path": "2DVector", "action": "Move", "isComposite": true},
+        {"name": "up", "id": "0002", "path": "<Keyboard>/w", "action": "Move", "isPartOfComposite": true},
+        {"name": "down", "id": "0003", "path": "<Keyboard>/s", "action": "Move", "isPartOfComposite": true},
+        {"name": "left", "id": "0004", "path": "<Keyboard>/a", "action": "Move", "isPartOfComposite": true},
+        {"name": "right", "id": "0005", "path": "<Keyboard>/d", "action": "Move", "isPartOfComposite": true},
+        {"id": "0006", "path": "<Keyboard>/leftShift", "action": "Sprint"},
+        {"id": "0007", "path": "<Keyboard>/space", "action": "Jump"},
+        {"id": "0008", "path": "<Mouse>/leftButton", "action": "Fire"}
+      ]
+    }
+  ],
+  "controlSchemes": []
+}

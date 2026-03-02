@@ -1,0 +1,22 @@
+{
+  "project": "Earned-screen battle-royale foundation",
+  "unityVersion": "2022 LTS",
+  "urp": true,
+  "scene": "Assets/Scenes/Main.unity",
+  "prefabs": [
+    "Assets/Prefabs/PREFAB_Player.prefab",
+    "Assets/Prefabs/PREFAB_Weapon_AR.prefab",
+    "Assets/Prefabs/PREFAB_Weapon_SMG.prefab",
+    "Assets/Prefabs/PREFAB_Weapon_Sniper.prefab"
+  ],
+  "scripts": [
+    "Assets/Scripts/PlayerController.cs",
+    "Assets/Scripts/CameraRig.cs",
+    "Assets/Scripts/WeaponSystem.cs",
+    "Assets/Scripts/WeaponSO.cs",
+    "Assets/Scripts/HealthSystem.cs",
+    "Assets/Scripts/GameManager.cs"
+  ],
+  "input": "Assets/Input/InputBindings.asset",
+  "commit": "32c3fe19640c298cb32330fda03bdad3fbf820fd"
+}
